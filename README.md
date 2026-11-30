@@ -2,7 +2,7 @@
 
 **Show the readings Indigo leaves out when it does not fully know a Z-Wave sensor, as Indigo devices of their own.**
 
-**Version:** 5.18 | **Author:** CliveS & Claude | **Needs:** Indigo 2022.1 or later, with a Z-Wave interface
+**Version:** 5.18.1 | **Author:** CliveS & Claude | **Needs:** Indigo 2022.1 or later, with a Z-Wave interface
 
 **[Read the full guide](https://highsteads.github.io/UniversalZWaveSensor/)** — setting up, what everything means, and what to do when something goes wrong.
 
@@ -52,6 +52,8 @@ Any Z-Wave device you have already added to your network through Indigo, so that
 The [full guide](https://highsteads.github.io/UniversalZWaveSensor/) goes through each step, explains every setting, and shows how to work out which readings a sensor can send when Indigo made only one device.
 
 ## What's new
+
+**v5.18.1** — Housekeeping only: nothing changes in how the plugin works. The test files moved out of the plugin bundle into the repository's tests folder, so the bundle holds only what Indigo runs.
 
 **v5.18** — A device's main on/off state now follows only the reports that are that device's job. A **Contact** follows door and garage-door reports, a **Lock** follows lock reports, a **Plug** or **Energy Monitor** follows switch reports, a **Scene** device follows button presses, and alarms such as water, smoke and sirens belong to the **Generic Sensor**. Before, a door contact sharing a sensor with a siren, a lock or a mains monitor could be switched by those.
 

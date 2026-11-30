@@ -6,8 +6,8 @@
 #              (temperature, humidity, contact, etc.) that Indigo does not expose
 #              natively. Uses subscribeToIncoming() to receive ALL Z-Wave bytes.
 # Author:      CliveS & Claude Opus 4.8, Claude Opus 5.5
-# Date:        01-11-2026
-# Version:     5.18
+# Date:        30-11-2026
+# Version:     5.18.1
 #
 # v5.18 (01-11-2026): every report now sets a device's primary on/off state
 # only when that kind of report is the device's job (PRIMARY_FAMILIES):

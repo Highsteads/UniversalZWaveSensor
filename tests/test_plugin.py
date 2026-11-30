@@ -116,7 +116,7 @@ _indigo.PluginBase   = object           # Plugin inherits from this
 sys.modules["indigo"] = _indigo
 
 # Import plugin.py from the same directory as this test file
-_HERE = os.path.dirname(os.path.abspath(__file__))
+_HERE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "UniversalZWaveSensor.indigoPlugin", "Contents", "Server Plugin"))
 sys.path.insert(0, _HERE)
 import plugin as _plugin_mod            # noqa: E402  (after sys.modules patch)
 
